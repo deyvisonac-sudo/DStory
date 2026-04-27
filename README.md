@@ -1,0 +1,6 @@
+{
+  "name": "DStory",
+  "description": "Um site moderno para curadoria de produtos e links de afiliados com as melhores ofertas da internet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

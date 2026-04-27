@@ -1,0 +1,92 @@
+export interface Product {
+  id: string;
+  name: string;
+  description: string;
+  price: number;
+  originalPrice?: number;
+  category: string;
+  image: string;
+  affiliateUrl: string;
+  rating: number;
+  reviews: number;
+  isHot?: boolean;
+}
+
+export const products: Product[] = [
+  {
+    id: '1',
+    name: 'Smartphone Galaxy S24 Ultra',
+    description: 'O smartphone mais avançado com IA integrada e câmera de 200MP.',
+    price: 6499.00,
+    originalPrice: 8999.00,
+    category: 'Eletrônicos',
+    image: 'https://picsum.photos/seed/s24/600/600',
+    affiliateUrl: 'https://example.com/affiliate/s24',
+    rating: 4.9,
+    reviews: 1240,
+    isHot: true,
+  },
+  {
+    id: '2',
+    name: 'Notebook Gamer Dell G15',
+    description: 'Potência extrema para seus jogos com RTX 4050 e processador i7.',
+    price: 5299.00,
+    originalPrice: 6500.00,
+    category: 'Informática',
+    image: 'https://picsum.photos/seed/dellg15/600/600',
+    affiliateUrl: 'https://example.com/affiliate/dellg15',
+    rating: 4.7,
+    reviews: 850,
+  },
+  {
+    id: '3',
+    name: 'Fone de Ouvido Sony WH-1000XM5',
+    description: 'O melhor cancelamento de ruído do mercado com som de alta fidelidade.',
+    price: 1899.00,
+    originalPrice: 2499.00,
+    category: 'Áudio',
+    image: 'https://picsum.photos/seed/sony/600/600',
+    affiliateUrl: 'https://example.com/affiliate/sony',
+    rating: 4.8,
+    reviews: 2100,
+    isHot: true,
+  },
+  {
+    id: '4',
+    name: 'Kindle Paperwhite 16GB',
+    description: 'Leitura confortável em qualquer lugar com tela de 6.8" e luz ajustável.',
+    price: 799.00,
+    originalPrice: 899.00,
+    category: 'Eletrônicos',
+    image: 'https://picsum.photos/seed/kindle/600/600',
+    affiliateUrl: 'https://example.com/affiliate/kindle',
+    rating: 4.9,
+    reviews: 15400,
+  },
+  {
+    id: '5',
+    name: 'Cadeira Gamer Ergonômica',
+    description: 'Conforto total para longas sessões de trabalho ou jogo.',
+    price: 899.00,
+    originalPrice: 1299.00,
+    category: 'Móveis',
+    image: 'https://picsum.photos/seed/chair/600/600',
+    affiliateUrl: 'https://example.com/affiliate/chair',
+    rating: 4.5,
+    reviews: 430,
+  },
+  {
+    id: '6',
+    name: 'Smartwatch Apple Watch Series 9',
+    description: 'Sua saúde e conectividade sempre no pulso com tela Retina sempre ativa.',
+    price: 3299.00,
+    originalPrice: 4199.00,
+    category: 'Eletrônicos',
+    image: 'https://picsum.photos/seed/applewatch/600/600',
+    affiliateUrl: 'https://example.com/affiliate/watch',
+    rating: 4.8,
+    reviews: 920,
+  },
+];
+
+export const categories = ['Todos', 'Eletrônicos', 'Informática', 'Áudio', 'Móveis'];
